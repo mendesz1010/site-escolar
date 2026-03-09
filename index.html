@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Morfologia e Climatologia</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f4f4f4;
+margin:0;
+}
+
+header{
+background:#2c3e50;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#34495e;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:40px;
+background:white;
+margin:20px;
+border-radius:8px;
+}
+
+button{
+padding:10px;
+background:#3498db;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:5px;
+}
+
+.quiz{
+background:#ecf0f1;
+padding:20px;
+margin-top:20px;
+border-radius:8px;
+}
+
+</style>
+
+<script>
+
+function mostrarResposta(){
+document.getElementById("resposta").style.display="block";
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Site Educacional</h1>
+<p>Morfologia e Climatologia</p>
+</header>
+
+<nav>
+<a href="#morfologia">Morfologia</a>
+<a href="#climatologia">Climatologia</a>
+<a href="#quiz">Quiz</a>
+</nav>
+
+<section id="morfologia">
+
+<h2>Morfologia</h2>
+
+<p>
+Morfologia é a área da gramática que estuda a estrutura e formação das palavras.
+Ela analisa como as palavras são construídas e classificadas.
+</p>
+
+<h3>Exemplos de classes gramaticais</h3>
+
+<ul>
+<li>Substantivo</li>
+<li>Verbo</li>
+<li>Adjetivo</li>
+<li>Advérbio</li>
+<li>Pronome</li>
+</ul>
+
+</section>
+
+<section id="climatologia">
+
+<h2>Climatologia</h2>
+
+<p>
+Climatologia é a ciência que estuda o clima da Terra e suas variações ao longo do tempo.
+Ela analisa padrões climáticos em diferentes regiões do planeta.
+</p>
+
+<h3>Elementos do clima</h3>
+
+<ul>
+<li>Temperatura</li>
+<li>Umidade</li>
+<li>Pressão atmosférica</li>
+<li>Ventos</li>
+<li>Precipitação</li>
+</ul>
+
+</section>
+
+<section id="quiz">
+
+<h2>Quiz</h2>
+
+<div class="quiz">
+
+<p><b>Pergunta:</b> Qual área estuda a formação das palavras?</p>
+
+<button onclick="mostrarResposta()">Mostrar resposta</button>
+
+<p id="resposta" style="display:none;">
+Resposta: Morfologia
+</p>
+
+</div>
+
+</section>
+
+</body>
+
+</html>
